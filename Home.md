@@ -31,5 +31,15 @@ CREATE HYPOTHETICAL index_name ON table_name (<cols>) <br />
 DROP HYPOTHETICAL index_name <br />
 EXPLAIN HYPOTHETICAL query_to_explain <br />
 
-Below we propose an example of using the above commands. 
+Below we propose an example of using the above commands.
+
+### Example
+
+With the help of the contrib pgbench of PostgreSQL we generated 1000000 tuples in pgbench_accounts table with the next command:<br />
+
+./pgbench -d -h localhost -p 5432 -U postgres -i -s 10 --foreign-keys
+ 
+Then we begin create a hypothetical index using the syntax proposed (CREATE HYPOTHETICAL INDEX hi_name ON table (<cols>)). The figure 1 show the SQL query related with create hypothetical index and its results, it bring to us the idea that the creation of this type of index goes well.
+
+![](https://drive.google.com/file/d/0B6vZTWLtidHWWDFOX01sWFNqRm8/view?usp=sharing)  
 
